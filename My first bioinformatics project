@@ -1,0 +1,35 @@
+
+# Trichosporon asahii Genome Assembly and Functional Annotation
+
+## Project Overview
+A practical bioinformatics project using Oxford Nanopore sequencing data to perform genome assembly and functional annotation through Galaxy Europe.
+
+## Objectives
+- Assess sequencing data quality.
+- Perform de novo genome assembly.
+- Evaluate assembly completeness.
+- Identify and mask repetitive regions.
+- Predict genes.
+- Perform functional annotation.
+
+## Workflow
+1. NanoStats: sequencing quality assessment
+2. Flye: genome assembly
+3. BUSCO: assembly completeness assessment
+4. RepeatModeler: repeat identification
+5. RepeatMasker: repeat masking
+6. Funannotate: gene prediction
+7. eggNOG-mapper: functional annotation
+8. InterProScan: protein domain and functional analysis
+
+## Platform
+Galaxy Europe
+
+## Project Status
+Practical workflow completed. Results and supporting reports are being documented.
+
+## Author
+Sarumathi G.
+
+## Note
+This repository documents a practical bioinformatics learning project. Results will be supported by relevant Galaxy reports and output files.
